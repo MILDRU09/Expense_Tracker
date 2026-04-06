@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-color: #6366f1;
+    --secondary-color: #818cf8;
+    --dark-bg: #0b0f19;
+    --card-bg: #111827;
+    --card-border: #1f2937;
+    --text-main: #f3f4f6;
+    --text-muted: #9ca3af;
+    --card-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: var(--text-main);
+    font-family: 'Outfit', 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Navbar */
+.app-navbar {
+    background-color: rgba(17, 24, 39, 0.8) !important;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--card-border) !important;
+}
+
+.navbar-brand {
+    color: var(--text-main) !important;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.navbar-brand .bg-primary {
+    background: linear-gradient(135deg, #6366f1, #a855f7) !important;
+    box-shadow: 0 4px 10px rgba(99, 102, 241, 0.4);
+}
+
+/* Cards */
+.card { 
+    border-radius: 16px; 
+    background-color: var(--card-bg) !important;
+    border: 1px solid var(--card-border) !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.shadow-sm { box-shadow: var(--card-shadow) !important; }
+
+/* Gradient Primary Card */
+.gradient-primary {
+    background: linear-gradient(135deg, #4f46e5 0%, #ec4899 100%) !important;
+    border: none !important;
+    position: relative;
+    overflow: hidden;
+}
+
+.gradient-primary::after {
+    content: '';
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+    background: linear-gradient(rgba(255,255,255,0.1), transparent);
+    pointer-events: none;
+}
+
+.gradient-primary .opacity-75 {
+    color: rgba(255,255,255,0.9) !important;
+    font-weight: 500;
+}
+
+/* Typography elements */
+p.text-muted {
+    color: var(--text-muted) !important;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+h2 {
+    font-weight: 700;
+    font-size: 2.2rem;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 10px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)) !important;
+    border: none;
+    box-shadow: 0 4px 10px rgba(99, 102, 241, 0.3);
+    color: #fff !important;
+}
+
+.btn-primary:hover {
+    box-shadow: 0 6px 15px rgba(99, 102, 241, 0.4);
+    transform: translateY(-1px);
+}
+
+.btn-outline-primary {
+    color: var(--secondary-color);
+    border-color: var(--card-border);
+    background-color: rgba(255,255,255,0.05);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: white;
+}
+
+/* Table styling for dark theme */
+.table {
+    color: var(--text-main);
+    --bs-table-bg: transparent;
+    --bs-table-hover-bg: rgba(255,255,255,0.03);
+    --bs-table-border-color: var(--card-border);
+}
+
+.table th {
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    border-top: none;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+/* Modals */
+.modal-content {
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--card-border);
+}
+
+.form-control, .form-select {
+    background-color: rgba(0,0,0,0.2) !important;
+    border: 1px solid var(--card-border) !important;
+    color: var(--text-main) !important;
+    border-radius: 10px;
+    padding: 0.6rem 1rem;
+}
+
+.form-control:focus, .form-select:focus {
+    box-shadow: 0 0 0 0.25rem rgba(99, 102, 241, 0.25);
+    border-color: var(--primary-color) !important;
+}
+
+::placeholder {
+    color: var(--text-muted) !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--dark-bg); 
+}
+::-webkit-scrollbar-thumb {
+    background: var(--card-border); 
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--text-muted); 
+}
